@@ -8,6 +8,12 @@ C++ · SFML 3.1.0 기반 **2인 로컬 물풍선 대전 게임** (팀 프로젝�
 - 인원: 5명 (모블교육센터 C++ 팀 프로젝트)
 - 원본 팀 저장소: [jsh161379/CrazyArcade-SFML](https://github.com/jsh161379/CrazyArcade-SFML)
 
+## 시연영상
+
+[![시연영상 보기](https://img.youtube.com/vi/TofVtgR45LY/hqdefault.jpg)](https://youtu.be/TofVtgR45LY)
+
+▶ [YouTube에서 시연영상 보기](https://youtu.be/TofVtgR45LY)
+
 ## 주요 기능
 - P1 / P2 키보드 입력·이동, 벽·블록 충돌 처리
 - 물풍선 설치·타이머, 십자 폭발 범위, 연쇄 폭발
